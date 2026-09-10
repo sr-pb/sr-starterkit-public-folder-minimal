@@ -24,31 +24,22 @@
     }
 }
 
-#header a,
-#nav {
-    &:focus-visible {
-        outline-offset: 2px;
-        outline-width: 2px;
-        outline-color: CanvasText;
-        outline-style: solid;
-    }
+// #header a,
+// #nav {
+//     &:focus-visible {
+//         outline-offset: 2px;
+//         outline-width: 2px;
+//         outline-color: CanvasText;
+//         outline-style: solid;
+//     }
 
-    @media (prefers-contrast: more) {
-        &:focus-visible {
-            outline: auto;
-        }
-    }
-}
+//     @media (prefers-contrast: more) {
+//         &:focus-visible {
+//             outline: auto;
+//         }
+//     }
+// }
 
-#nav {
-    &:focus-visible {
-        outline-offset: -2px;
-
-        @include media('md') {
-            outline-offset: 6px;
-        }
-    }
-}
 
 #main {
     &[tabindex="-1"] {

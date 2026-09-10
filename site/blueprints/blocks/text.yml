@@ -1,0 +1,17 @@
+name: field.blocks.text.name
+icon: text
+wysiwyg: true
+preview: text
+
+fields:
+  text:
+    type: writer
+    headings:
+      - 2
+    nodes:
+      - heading
+      - paragraph
+    marks:
+      - link
+      - email
+      - clear
