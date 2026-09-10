@@ -37,6 +37,6 @@ Examples:
 | ---------------------------- | --------------------------------- |
 | `npm run deploy:live:dry`    | Dry run against live              |
 | `npm run deploy:live`        | Deploy to live                    |
-| `npm run deploy:staging:dry` | Dry run against staging           |
-| `npm run deploy:staging`     | Deploy to staging                 |
+| `npm run deploy:dev:dry`     | Dry run against dev               |
+| `npm run deploy:dev`         | Deploy to dev                     |
 
