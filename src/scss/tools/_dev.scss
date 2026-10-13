@@ -182,7 +182,7 @@
     position: fixed;
     top: 0;
     bottom: 0;
-    width: calc(100vw - var(--scrollbar-width));
+    width: calc(100vw - var(--scrollbar));
 
     // z-index: -1;
     z-index: 99998;
@@ -205,7 +205,7 @@
 .dev-grid-spacing {
     grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
     grid-template-rows: repeat(1, minmax(0, 1fr));
-    grid-column-gap: var(--gutter);
+    grid-column-gap: var(--gap);
     grid-row-gap: 0px;
 
     mix-blend-mode: multiply;

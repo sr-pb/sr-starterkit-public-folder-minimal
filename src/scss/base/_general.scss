@@ -68,7 +68,7 @@ button {
 
 .is-stuck {
     body {
-        padding-right: var(--scrollbar-width);
+        padding-right: var(--scrollbar);
         overflow: hidden;
     }
 }
